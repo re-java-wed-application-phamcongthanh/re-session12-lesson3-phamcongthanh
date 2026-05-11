@@ -1,0 +1,15 @@
+Theo em, việc đưa các thông số như tên bệnh viện, hotline hay IP database vào file application.properties sẽ giúp chương trình dễ quản lý hơn thay vì viết trực tiếp trong code Java.
+Ví dụ nếu bệnh viện đổi tên hoặc đổi số hotline thì chỉ cần sửa ở một nơi trong file cấu hình, không cần đi tìm từng dòng code để sửa. Điều này giúp tiết kiệm thời gian và tránh bị sót.
+Ngoài ra, việc tách phần cấu hình ra khỏi code cũng giúp mã nguồn rõ ràng hơn. File Java sẽ tập trung xử lý nghiệp vụ, còn các thông số hệ thống sẽ được quản lý riêng trong file properties.
+Em thấy cách này còn thuận tiện khi triển khai thực tế vì mỗi môi trường có thể dùng cấu hình khác nhau mà không cần sửa code. Ví dụ:
+máy local
+server test
+server production
+mỗi nơi có thể dùng database hoặc port khác nhau.
+
+Tóm lại, dùng application.properties giúp:
+dễ bảo trì
+dễ thay đổi cấu hình
+giảm hard-code
+code sạch và chuyên nghiệp hơn
+thuận tiện khi triển khai hệ thống thực tế
